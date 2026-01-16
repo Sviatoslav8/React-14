@@ -1,0 +1,130 @@
+.container-catalog-filter{
+    margin-top: 40px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.choice-container{
+    width: 500px;
+    height: 600px;
+    padding-top: 90px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 10px;
+    background-color: rgb(227, 242, 255);
+}
+
+.choice-text{
+    color: rgb(19, 72, 122);
+    font-weight: 600;
+    margin-right: 20px;
+}
+
+.choice-text-price{
+    color: rgb(19, 72, 122);
+    font-weight: 600;
+    margin-left: 10px;
+}
+
+.choice-text-from{
+    color: rgb(19, 72, 122);
+    font-weight: 600;
+    margin-left: 10px;
+}
+
+.choice-container input{
+    width: 100px;
+    height: 25px;
+    margin-left: 10px;
+    border-radius: 5px;
+    border: 2px solid gray;
+    box-shadow: 2px 2px 2px gray;
+    padding: 5px;
+}
+
+.choice-container select{
+    width: 170px;
+    height: 30px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.title-Catalog{
+    color: rgb(12, 137, 255);
+    text-align: center;
+}
+
+.item-catalog{
+    display: flex;
+}
+
+.item-sort{
+    margin-top: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    height: 230px;
+}
+
+.item-catalog-price{
+    display: flex;
+    margin-top: 50px;
+}
+
+.choice-container input:focus{
+    outline: none;
+    border: 2px solid rgb(12, 137, 255);
+}
+.choice-container input:hover{
+    border: 2px solid rgb(12, 137, 255);
+}
+.choice-container select:focus{
+    outline: none;
+    border: 2px solid rgb(12, 137, 255);
+}
+.choice-container select:hover{
+    border: 2px solid rgb(12, 137, 255);
+}
+
+.btn-catalog{
+    margin-top: 30px;
+
+    width: 350px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn-choice-catalog{
+    width: 200px;
+    height: 45px;
+    border-radius: 10px;
+    color: rgb(12, 137, 255);
+    font-weight: 500;
+    background-color: #fff;
+    font-size: 18px;
+    border: 2px solid rgb(12, 137, 255);
+    margin-top: 1px;
+}
+
+.btn-choice-catalog:hover{
+    background-color: rgb(12, 137, 255);
+    color: #fff;
+}
+
+.back-catalog{
+    text-decoration: none;
+    padding: 10px 30px 10px 30px;
+    border-radius: 10px;
+    color: #fff;
+    font-weight: 600;
+    font-size: 15px;
+    border: 2px solid rgb(255, 172, 18);
+    background-color: rgb(255, 172, 18);
+}
+
+.back-catalog:hover{
+    background-color: #fff;
+    color: rgb(255, 172, 18);
+}

@@ -1,0 +1,39 @@
+.container-category{
+    width: 330px;
+    height: 40px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 5px;
+    box-shadow: 2px 2px 2px 2px gray;
+    margin-bottom: 30px;
+    border: 2px solid gray;
+}
+
+.container-category:hover{
+    border: 2px solid rgb(12, 137, 255);
+}
+
+.category-title{
+    color: rgb(13, 25, 77);
+    margin-left: 20px;
+    margin-top: 7px;
+    font-weight: 600;
+}
+
+.update-category{
+    width: 25px;
+    margin-right: 20px;
+    height: 25px;
+    cursor: pointer;
+}
+
+.remove-category{
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+}
+
+.item-img{
+    margin-top: 6px;
+    margin-right: 20px;
+}

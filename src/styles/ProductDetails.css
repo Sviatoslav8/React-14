@@ -1,0 +1,137 @@
+.container-details{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 70px;
+}
+
+.flex-details{
+    width: 950px;
+    height: 600px;
+    display: flex;
+    justify-content: space-around;
+    box-shadow: 1px 1px 1px 3px rgb(128, 128, 128);
+    background-color: rgb(243, 243, 243);
+}
+
+.img-details{
+    max-width: 400px;
+    max-height: 380px;
+    object-fit: contain;
+    border: 2px solid gray;
+    border-radius: 10px;
+    margin-left: 20px;
+}
+
+.title-details{
+    text-align: center;
+    color: rgb(19, 72, 122);
+}
+
+.item-details{
+    height: 90%;
+    margin-top: 30px;
+    margin-right: 20px;
+}
+
+.description-details{
+    margin-top: 40px;
+    font-weight: 500;
+    color: rgb(119, 119, 119);
+    width: 350px;
+    padding: 10px;
+    background-color: aliceblue;
+    border-radius: 5px;
+    box-shadow: 1px 1px 1px 2px rgb(128, 128, 128);
+    height: auto;
+    margin-bottom: 20px;
+    text-align: center;
+    margin-left: 65px;
+}
+
+.line-details{
+    width: 450px;
+}
+
+.stock-details{
+    color: rgb(18, 180, 18);
+    font-weight: 500;
+}
+
+.item-details-info{
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-around;
+    box-shadow: 1px 1px 1px 2px rgb(128, 128, 128);
+    height: 40px;
+    padding-top: 8px;
+    border-radius: 5px;
+    background-color: aliceblue;
+}
+
+.price-text-details{
+    font-weight: 500;
+    color: rgb(19, 72, 122);
+}
+
+.price-details{
+    color: gray;
+    font-weight: 500;
+    font-size: 12px;
+}
+
+.category-details{
+    font-weight: 500;
+    color: rgb(19, 72, 122);
+}
+
+.sale-details{
+    font-weight: 500;
+    color: rgb(189, 189, 0);
+}
+
+.btn-details{
+    border: 1px solid black;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+}
+
+.back-link-details{
+    text-decoration: none;
+    padding: 10px 80px 10px 80px;
+    border-radius: 10px;
+    color: #fff;
+    font-weight: 600;
+    font-size: 15px;
+    border: 2px solid rgb(255, 172, 18);
+    background-color: rgb(255, 172, 18);
+}
+
+.back-link-details:hover{
+    background-color: #fff;
+    color: rgb(255, 172, 18);
+}
+
+.btn-add-cart{
+    width: 250px;
+    height: 45px;
+    border-radius: 10px;
+    color: rgb(12, 137, 255);
+    font-weight: 500;
+    background-color: #fff;
+    font-size: 18px;
+    border: 2px solid rgb(12, 137, 255);
+}
+
+.btn-add-cart:hover{
+    background-color: rgb(12, 137, 255);
+    color: #fff;
+}
+
+.container-btn-back-details{
+    width: 500px;
+    margin-top: 150px;
+    display: flex;
+    justify-content: space-between;
+}

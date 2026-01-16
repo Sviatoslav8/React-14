@@ -1,0 +1,20 @@
+.container-not-product{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 80px;
+}
+
+.flex-bot-product{
+    border: 1px solid black;
+    width: 400px;
+    height: 100px;
+    box-shadow: 4px 4px 4px 4px gray;
+    border-radius: 10px;
+}
+
+.title-not-product{
+    text-align: center;
+    color: gray;
+    margin-top: 30px;
+}

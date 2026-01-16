@@ -1,0 +1,110 @@
+.container-add-modal-product{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.flex-add-modal-product{
+    margin-top: 45px;
+    width: 700px;
+    height: 700px;
+    border: 1px solid gray;
+    box-shadow: 2px 2px 5px 5px gray;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.flex-add-modal-product input{
+    width: 350px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 2px solid gray;
+}
+.flex-add-modal-product textarea{
+    width: 350px;
+    border-radius: 5px;
+    padding-top: 10px;
+    padding-left: 10px;
+    border: 2px solid gray;
+}
+.item-add-product-modal-other select{
+    width: 200px;
+    padding: 5px;
+    color: gray;
+}
+
+.item-add-product-modal-other span{
+    margin-right: 5px;
+}
+
+.item-add-product-modal-other{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 40px;
+}
+
+.item-add-product-modal-other input{
+    width: 200px;
+}
+
+.flex-add-modal-product span{
+    margin-bottom: 5px;
+    color: rgb(19, 72, 122);
+    font-weight: 500;
+}
+
+.item-add-product-modal{
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+}
+
+.flex-add-modal-product input:focus{
+    outline: none;
+    border: 2px solid rgb(12, 137, 255);
+}
+.flex-add-modal-product input:hover{
+    border: 2px solid rgb(12, 137, 255);
+}
+
+.item-btn-add-modal-product{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 75px;
+
+}
+
+.back-add-modal-product{
+    text-decoration: none;
+    padding: 10px 60px 10px 60px;
+    border-radius: 10px;
+    color: #fff;
+    font-weight: 600;
+    font-size: 15px;
+    border: 2px solid rgb(255, 172, 18);
+    background-color: rgb(255, 172, 18);
+}
+
+.back-add-modal-product:hover{
+    background-color: #fff;
+    color: rgb(255, 172, 18);
+}
+
+.add-btn-modal-product{
+    width: 300px;
+    height: 40px;
+    border-radius: 10px;
+    color: rgb(12, 137, 255);
+    font-weight: 500;
+    background-color: #fff;
+    font-size: 18px;
+    border: 2px solid rgb(12, 137, 255);
+}
+
+.add-btn-modal-product:hover{
+    background-color: rgb(12, 137, 255);
+    color: #fff;
+}

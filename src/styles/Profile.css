@@ -1,0 +1,125 @@
+.container-profile{
+    width: 100%;
+    margin-top: 80px;
+    display: flex;
+    justify-content: center;
+}
+
+.flex-profile{
+    background-color: rgb(245, 245, 245);
+    width: 500px;
+    height: 550px;
+    display: flex;
+    border-radius: 10px;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 4px 4px 4px gray;
+}
+
+.link-logout{
+    margin-left: auto;
+    margin-right: 13px;
+    margin-bottom: 10px;
+}
+
+.btn-logout{
+    margin-top: 20px;
+    border-radius: 5px;
+    width: 70px;
+    height: 35px;
+    background-color: rgb(224, 22, 22);
+    border: none;
+    color: #fff;
+}
+
+.btn-logout:hover{
+    background-color: rgb(194, 18, 18);
+}
+
+.item-title{
+    border-radius: 5px;
+    width: 100%;
+    background-color: rgb(12, 137, 255);
+    text-align: center;
+    height: 45px;
+    padding-top: 5px;
+}
+
+.item-title h2{
+    color: #fff;
+}
+
+.item{
+    background-color: rgb(247, 247, 247);
+    box-shadow: 2px 2px 2px 3px gray;
+    border-radius: 15px;
+    display: flex;
+    margin-bottom: 40px;
+    width: 320px;
+    height: 55px;
+}
+
+.item p{
+    color: rgb(13, 25, 77);
+    margin-top: 15px;
+    margin-left: 10px;
+}
+
+.item input{
+    width: 250px;
+    margin-top: 12px;
+    height: 30px;
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+    margin-left: 36px;
+}
+
+.item input:focus{
+    outline: none;
+    border: 2px solid rgb(12, 137, 255);
+}
+.item input:hover{
+    border: 2px solid rgb(12, 137, 255);
+}
+
+.back-btn-profile{
+    text-decoration: none;
+    width: 100px;
+    padding-top: 8px;
+    padding-left: 28px;
+    border-radius: 10px;
+    color: #fff;
+    font-weight: 600;
+    font-size: 15px;
+    background-color: rgb(255, 172, 18);
+    border: 2px solid rgb(255, 172, 18);
+}
+
+.back-btn-profile:hover{
+    background-color: #fff;
+    color: rgb(255, 172, 18);
+}
+
+.item-btn-profile{
+    width: 350px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.update-profile-btn{
+    width: 200px;
+    height: 40px;
+    border-radius: 10px;
+    color: rgb(12, 137, 255);
+    font-weight: 500;
+    background-color: #fff;
+    font-size: 18px;
+    border: 2px solid rgb(12, 137, 255);
+    margin-top: 1px;
+}
+
+.update-profile-btn:hover{
+    background-color: rgb(12, 137, 255);
+    color: #fff;
+}

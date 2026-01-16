@@ -1,0 +1,48 @@
+.container-modal-category{
+    border: 2px solid rgb(21, 0, 255);
+    width: 400px;
+    background-color: rgb(246, 246, 246);
+    border-radius: 10px;
+    position: absolute;
+    top: 80px;
+}
+
+.input-modal-category{
+    width: 300px;
+    height: 30px;
+    margin-left: 10px;
+    border-radius: 5px;
+    border: 2px solid gray;
+    box-shadow: 2px 2px 2px gray;
+    padding: 5px;
+    margin-top: 20px;
+    margin-left: 45px;
+    margin-bottom: 20px;
+}
+
+.input-modal-category:focus{
+    outline: none;
+    border: 2px solid rgb(12, 137, 255);
+}
+.input-modal-category:hover{
+    border: 2px solid rgb(12, 137, 255);
+}
+
+.add-btn-category{
+    width: 200px;
+    height: 40px;
+    border-radius: 10px;
+    text-decoration: none;
+    padding-left: 23px;
+    padding-top: 5px;
+    color: rgb(12, 137, 255);
+    font-weight: 500;
+    background-color: #fff;
+    font-size: 18px;
+    border: 2px solid rgb(12, 137, 255);
+}
+
+.add-btn-category:hover{
+    background-color: rgb(12, 137, 255);
+    color: #fff;
+}

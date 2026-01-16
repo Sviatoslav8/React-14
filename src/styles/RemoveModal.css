@@ -1,0 +1,57 @@
+.contrainer-remove-modal{
+    border: 2px solid rgb(21, 0, 255);
+    width: 400px;
+    background-color: rgb(246, 246, 246);
+    border-radius: 10px;
+    position: absolute;
+    top: 90px;
+    height: 150px;
+}
+
+.flex-remove-modal{
+    width: 100%;
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.title-remove-modal{
+    text-align: center;
+    margin-top: 10px;
+    color: rgb(19, 72, 122);
+}
+
+.remove-btn-modal{
+    cursor: pointer;
+    width: 150px;
+    height: 40px;
+    border-radius: 10px;
+    color: rgb(12, 137, 255);
+    font-weight: 500;
+    background-color: #fff;
+    font-size: 18px;
+    text-align: center;
+    border: 2px solid rgb(12, 137, 255);
+}
+
+.remove-btn-modal:hover{
+    background-color: rgb(12, 137, 255);
+    color: #fff;
+}
+
+.back-btn-remove-modal{
+    cursor: pointer;
+    width: 100px;
+    text-align: center;
+    border-radius: 10px;
+    color: #fff;
+    font-weight: 600;
+    font-size: 15px;
+    background-color: rgb(255, 172, 18);
+    border: 2px solid rgb(255, 172, 18);
+}
+
+.back-btn-remove-modal:hover{
+    background-color: #fff;
+    color: rgb(255, 172, 18);
+}

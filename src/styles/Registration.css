@@ -1,0 +1,97 @@
+.container-register{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+}
+
+.flex-register{
+    width: 500px;
+    height: 600px;
+}
+
+.container-title{
+    width: 100%;
+    text-align: center;
+    height: 60px;
+    background-color: rgb(12, 137, 255);
+    padding-top: 12px;
+    border-radius: 10px 10px 0 0;
+}
+
+.title-register{
+    color: #fff;
+}
+
+.form-register{
+    background-color: rgb(210, 234, 255);
+    height: 91%;
+    border-radius: 0 0 10px 10px;
+    padding-top: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+.text-register{
+    color: rgb(14, 32, 116);
+    font-weight: 500;
+    font-size: 16px;
+    margin-left: 60px;
+    margin-bottom: 5px;
+}
+
+.input-register{
+    border-radius: 5px;
+    border: 2px solid gray;
+    width: 350px;
+    padding: 10px;
+    margin-left: 60px;
+    margin-bottom: 15px;
+}
+
+.input-register:focus{
+    outline: none;
+    border: 2px solid rgb(12, 137, 255);
+}
+.input-register:hover{
+    border: 2px solid rgb(12, 137, 255);
+}
+
+.register-btn{
+    width: 250px;
+    height: 40px;
+    border-radius: 10px;
+    color: rgb(12, 137, 255);
+    font-weight: 500;
+    background-color: #fff;
+    font-size: 18px;
+    border: 2px solid rgb(12, 137, 255);
+}
+
+.register-btn:hover{
+    background-color: rgb(12, 137, 255);
+    color: #fff;
+}
+
+.container-btn{
+    margin-top: 40px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.back-register{
+    text-decoration: none;
+    padding: 10px 30px 10px 30px;
+    border-radius: 10px;
+    color: #fff;
+    font-weight: 600;
+    font-size: 15px;
+    border: 2px solid rgb(255, 172, 18);
+    background-color: rgb(255, 172, 18);
+}
+
+.back-register:hover{
+    background-color: #fff;
+    color: rgb(255, 172, 18);
+}

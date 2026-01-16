@@ -1,0 +1,12 @@
+.footer{
+    width: 100%;
+    background-color: rgb(12, 137, 255);
+    height: 100px;
+    padding-top: 40px;
+    margin-top: 30px;
+}
+
+.footer-title{
+    color: #fff;
+    text-align: center;
+}
